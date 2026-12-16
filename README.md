@@ -1,3 +1,4 @@
+<div lang="pt-BR">
 # 👨🏻‍💻 Lucas Alves
 
 **`Estudante de Desenvolvimento de Sistemas`**
@@ -29,7 +30,6 @@
 | **Introdução à Cibersegurança** | Cisco Networking Academy | Em andamento |
 
 
-lang: pt-BR
 <!-- ### 📈 Estatísticas
 
 <img
@@ -45,4 +45,6 @@ lang: pt-BR
     width="200px"
     style="padding-right: 10px;"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-alves-la&layout=compact&theme=dark&langs_count=3&locale=pt-br"
-/>  <--
+/>  -->
+
+<div/>
