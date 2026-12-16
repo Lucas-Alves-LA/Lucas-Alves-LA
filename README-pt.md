@@ -1,4 +1,3 @@
-<div translate="no">
 # 👨🏻‍💻 Lucas Alves
 
 **`Estudante de Desenvolvimento de Sistemas`**
@@ -46,5 +45,3 @@
     style="padding-right: 10px;"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-alves-la&layout=compact&theme=dark&langs_count=3&locale=pt-br"
 />  -->
-
-<div/>
