@@ -5,7 +5,7 @@
 
 ## Olá👋
 
->Sou estudante de Desenvolvimento de Sistemas na Etec (integrado ao Ensino Médio), em busca da minha oportunidade de Estágio na área de tecnologia.
+>Sou estudante de Desenvolvimento de Sistemas na Etec (integrado ao Ensino Médio), em busca da minha primeira oportunidade de Estágio na área da tecnologia.
 >
 >Tenho 15 anos e atuo há 6 meses no setor de Recursos Humanos de uma empresa nacional famosa na área de acessibilidade e libras. Essa experiência me ajudou a entender e aplicar processos corporativos, trabalho em equipe, responsabilidade, organização e comunicação no ambiente corporativo.
 
