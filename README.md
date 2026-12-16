@@ -29,8 +29,7 @@
 | **Introdução à Cibersegurança** | Cisco Networking Academy | Em andamento |
 
 
-<br/>
-
+lang: pt-BR
 <!-- ### 📈 Estatísticas
 
 <img
