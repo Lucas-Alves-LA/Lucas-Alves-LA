@@ -1,4 +1,4 @@
-<div lang="pt-BR">
+<div lang="pt-BR" translate="no">
 # 👨🏻‍💻 Lucas Alves
 
 **`Estudante de Desenvolvimento de Sistemas`**
